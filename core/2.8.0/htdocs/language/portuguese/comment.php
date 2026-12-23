@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Desativar comentários');
 define('_CM_USER', 'Nome');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Site');
+
+// ---- scaffolded for [portuguese] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Não foi possível guardar o comentário.');

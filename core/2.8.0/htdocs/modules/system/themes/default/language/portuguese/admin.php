@@ -57,3 +57,9 @@ define('_OXYGEN_HELP_DESC_3', 'Se precisar de mais ajuda e informações para us
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Pacotes Composer');
 
+
+// ---- scaffolded for [portuguese] from english/htdocs/modules/system/themes/default/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editores');
+define('_OXYGEN_DARK_MODE', 'Modo escuro');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Nenhum aviso de segurança publicado abrange uma versão instalada (verificado com o Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Verificação de avisos indisponível.');

@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Verificar tabela(s)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Analisar tabela(s)');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'registo(s)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Otimizar tabela(s)');
+
+// ---- scaffolded for [portuguese] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Não foi possível criar ou proteger o diretório do dump, pelo que nenhum dump foi escrito.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'O dump foi escrito, mas não foi possível restringir as suas permissões ao proprietário (0600). Verifique o ficheiro antes de o deixar no servidor.');

@@ -123,3 +123,21 @@ define('_US_DESCRIPTIONMAX', 'Comprimento máximo: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Tem a certeza de que pretende terminar sessão?');
+
+// ---- scaffolded for [portuguese] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'A palavra-passe contém um carácter que não pode ser utilizado.');
+define('_US_PWDTOOLONG', 'A palavra-passe excede o comprimento máximo.');
+define('_US_FORGETDEVICES', 'Esquecer dispositivos memorizados');
+define('_US_FORGETDEVICES_CONFIRM', 'Impedir que todos os dispositivos que memorizam esta conta iniciem sessão automaticamente? Cada um pedirá a sua palavra-passe da próxima vez. As sessões já abertas noutros dispositivos continuam abertas até terminarem; altere a sua palavra-passe para as terminar também.');
+define('_US_FORGETDEVICES_DONE', 'Os seus dispositivos memorizados foram esquecidos. Cada um pedirá a sua palavra-passe da próxima vez.');
+define('_US_FORGETDEVICES_FAILED', 'Não foi possível esquecer os seus dispositivos memorizados. Tente novamente mais tarde.');
+define('_US_REMEMBER_NOT_CLEARED', 'Não foi possível limpar no servidor um início de sessão memorizado neste dispositivo. O respetivo proprietário pode interrompê-lo com «Esquecer dispositivos memorizados» nas definições da sua conta.');
+define('_US_LOGOUT_UNCONFIRMED', 'Este dispositivo terminou a sessão, mas o site não conseguiu confirmar que o início de sessão memorizado foi cancelado. Se suspeitar que o cookie foi copiado, use «Esquecer dispositivos memorizados» ou altere a sua palavra-passe.');
+define('_US_REMEMBER_NOT_SAVED', 'Iniciou sessão, mas não foi possível memorizar este dispositivo. Será pedida a sua palavra-passe da próxima vez.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmasters');
+define('_US_GROUP_USERS', 'Usuários Registrados');
+define('_US_GROUP_ANONYMOUS', 'Usuários Anônimos');
+define('_US_LANGUAGE', 'Idioma');
+define('_US_LANGUAGE_DESC', 'Selecione o idioma utilizado na sua conta.');
